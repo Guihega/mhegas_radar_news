@@ -1,0 +1,12 @@
+{
+  "bot_config": {
+    "token": "TU_TELEGRAM_TOKEN",
+    "chat_id": "TU_CHAT_ID",
+    "openai_api_key": "TU_OPENAI_KEY",
+    "db_name": "radar_tech.db",
+    "intervalo": 3600
+  },
+  "sources": {
+    "Novedades": "https://ejemplo.com/rss"
+  }
+}
